@@ -1,1 +1,0 @@
-Folder Lab1 contains screenshots of installation!
