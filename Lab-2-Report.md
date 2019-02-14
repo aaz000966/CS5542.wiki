@@ -1,3 +1,1 @@
-A student and I faced an issue regarding the apache package, and we still working on it with our beloved instructor
-stay tuned for updates.
-Zakari 
+After a lovely meeting with Ms. Shekar, we finally got this machine working properly 
