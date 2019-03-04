@@ -1,4 +1,4 @@
-CS5542 Big Data Analytics and App
+
 Lab Assignment #1 Report
 Zakari, Abdulmuhaymin (29)
 
@@ -61,6 +61,7 @@ I used NLTK, an open source python NLP library that has great potentials. I trie
 
 As it’s shown, the first part of this program produces a text file with the dataset segmented or tokenized:
 
+![](https://github.com/aaz000966/CS5542/blob/master/Lab1-1/Ss4.jpg)
 
 
 
@@ -71,7 +72,7 @@ As it’s shown, the first part of this program produces a text file with the da
 
 The second part produces a file of the lemmatized version of the dataset:
 
-
+![](https://github.com/aaz000966/CS5542/blob/master/Lab1-1/Ss3.jpg)
  
 
 •	Sift:
@@ -135,6 +136,10 @@ I used 2 images that reflect my project theme (food) and take benefits of the si
 
 
 Output:
+
+![](https://github.com/aaz000966/CS5542/blob/master/Lab1-1/Ss1.jpg)
+
+![](https://github.com/aaz000966/CS5542/blob/master/Lab1-1/Ss2.jpg)
 
 
 
